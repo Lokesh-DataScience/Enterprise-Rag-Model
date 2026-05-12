@@ -1,0 +1,41 @@
+# ─── Web Framework ────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ─── Database ─────────────────────────────────────────────────
+asyncpg==0.29.0
+sqlalchemy[asyncio]==2.0.30
+alembic==1.13.1
+redis[hiredis]==5.0.4
+psycopg2-binary==2.9.9
+
+# ─── ML / Embeddings ──────────────────────────────────────────
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
+numpy==1.26.4
+torch==2.3.0
+transformers==4.41.2
+
+# ─── Document Parsing ─────────────────────────────────────────
+pymupdf==1.24.3            # PDF
+python-docx==1.1.2         # DOCX
+pandas==2.2.2              # CSV
+beautifulsoup4==4.12.3     # HTML
+lxml==5.2.2
+
+# ─── Text Processing ──────────────────────────────────────────
+nltk==3.8.1
+rank-bm25==0.2.2           # BM25 keyword search
+
+# ─── LLM ──────────────────────────────────────────────────────
+groq==0.9.0                # Free LLM inference
+
+# ─── Utilities ────────────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.3.0
+python-dotenv==1.0.1
+httpx==0.27.0
+tenacity==8.3.0            # Retry logic
+loguru==0.7.2
+tiktoken==0.7.0            # Token counting
